@@ -1,4 +1,4 @@
 {
   "version": 1,
-  "apps": ["assetinspector", "colorforge", "formforge-studio", "jsonvista", "workflow-sketch"]
+  "apps": ["assetinspector", "colorforge", "formforge-studio", "jsonvista", "workflow-sketch", "noteweave", "frameproof", "cardpress", "tileforge"]
 }

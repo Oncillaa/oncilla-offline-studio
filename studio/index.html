@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#101723">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
-  <meta name="description" content="Шесть локальных приложений Oncilla, без регистрации и внешних запросов.">
+  <meta name="description" content="Коллекция локальных приложений Oncilla, без регистрации и внешних запросов.">
   <title>Oncilla Offline Studio</title>
   <link rel="icon" href="/studio/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/studio/style.css">
@@ -38,9 +38,18 @@
     <section aria-labelledby="apps-title">
       <div class="section-head">
         <div><p class="eyebrow">01 / РАБОЧЕЕ МЕСТО</p><h2 id="apps-title">Инструменты</h2></div>
-        <div class="count" id="count"></div>
+        <div class="count" id="count" aria-live="polite"></div>
+      </div>
+      <div class="tool-filter" aria-label="Поиск и категории">
+        <label class="app-search">
+          <span aria-hidden="true">⌕</span>
+          <input type="search" id="app-query" placeholder="Найти приложение" aria-label="Найти приложение" autocomplete="off" maxlength="120">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <div class="group-tabs" id="group-tabs" role="group" aria-label="Категории приложений"></div>
       </div>
       <div id="apps" class="apps"></div>
+      <p class="empty-tools" id="empty-tools" hidden>Ничего не найдено. Измените запрос или категорию.</p>
       <noscript><p>Для запуска приложений нужен JavaScript.</p></noscript>
     </section>
     <footer>

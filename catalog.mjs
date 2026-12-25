@@ -1,4 +1,4 @@
-export const version='1.0.0';
+export const version='1.1.0';
 
 // Explicit relative paths from the six neighboring, trusted source checkouts.
 // Never add a user file, generated test report, credential, or wildcard here.

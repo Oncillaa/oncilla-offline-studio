@@ -53,3 +53,18 @@ footer span:last-child{text-align:right}
 @media(max-width:850px){.apps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:570px){.topbar{min-height:56px}.build{display:none}.local{font-size:.54rem;gap:6px}.intro{min-height:0;padding:20px 0 14px;gap:12px;grid-template-columns:1fr}.intro-copy{margin:.5rem 0 0;font-size:.84rem}.hero-aside{display:none}.apps{gap:6px}.card{padding:9px 7px;min-height:0;gap:6px}.card h3{font-size:.98rem}.description{font-size:.70rem}.card-bottom{padding-top:5px}.chip{font-size:.56rem;padding:2px 4px}.group,.index{font-size:.56rem}.code{width:33px;height:27px;font-size:.65rem}.arrow{font-size:.92rem}.section-head{padding:9px 0 7px}.count{font-size:.56rem}footer{font-size:.50rem;letter-spacing:.08em}}
 @media(max-width:319px){.apps{grid-template-columns:1fr}.card h3{font-size:1.1rem}}
+
+.tool-filter{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0 0 11px;min-width:0}
+.app-search{display:flex;align-items:center;gap:6px;min-height:36px;padding:0 8px;color:#c0d0e9;background:#132033;border:1px solid #3a5271;border-radius:7px}
+.app-search input{font:inherit;border:0;background:transparent;color:var(--text);outline:0;width:165px;min-width:0;font-size:.81rem}
+.app-search input::placeholder{color:#a7b9d1}
+.app-search:focus-within{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.app-search kbd{font:.68rem var(--mono);color:#c3d6ed;background:#253750;border-radius:3px;padding:1px 5px}
+.group-tabs{display:flex;flex-wrap:wrap;align-items:center;gap:5px;min-width:0}
+.group-tab{font:650 .59rem var(--mono);min-height:32px;padding:4px 8px;letter-spacing:.04em;border:1px solid #344863;border-radius:6px;background:#162337;color:#b9c9e2;cursor:pointer}
+.group-tab[aria-pressed=true]{color:#e7f2ff;background:#284671;border-color:#789fda}
+.group-tab:hover{border-color:#9cbeee}
+.group-tab:focus-visible{outline:2px solid #cfe0ff;outline-offset:3px}
+.empty-tools{padding:24px 12px;color:#bccbe2;text-align:center;border:1px dashed #3d506e;border-radius:9px;font-size:.85rem}
+[hidden]{display:none!important}
+@media(max-width:570px){.tool-filter{margin-bottom:7px;gap:5px}.app-search{min-height:35px;flex:1}.app-search input{flex:1;width:auto}.app-search kbd{display:none}.group-tab{min-height:31px;padding-inline:5px;font-size:.58rem}.group-tabs{gap:4px}}
