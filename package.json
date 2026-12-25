@@ -1,0 +1,10 @@
+{
+  "name":"oncilla-offline-studio",
+  "version":"1.0.0",
+  "private":true,
+  "description":"Loopback launcher and bundler for six local-first Oncilla tools.",
+  "type":"module",
+  "engines":{"node":">=20"},
+  "scripts":{"build":"node build.mjs","test":"node --test","start":"node dist/Oncilla-Offline-Studio/server.mjs"},
+  "license":"MIT"
+}

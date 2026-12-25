@@ -1,0 +1,4 @@
+{
+  "version": 1,
+  "apps": ["assetinspector", "colorforge", "formforge-studio", "jsonvista", "workflow-sketch"]
+}
