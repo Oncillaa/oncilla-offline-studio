@@ -1,3 +1,5 @@
+![Oncilla Offline Studio — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 # Oncilla Offline Studio 1.1
 
 **Fifteen real local-first tools in one collection.** No account or automatic external data transfer. Choose the Node-powered edition or the standalone HTML edition. [Русский](README.md)

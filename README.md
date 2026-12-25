@@ -1,3 +1,5 @@
+![Oncilla Offline Studio — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 # Oncilla Offline Studio 1.1
 
 **Пятнадцать настоящих инструментов, одна мастерская.** Работает без интернета и аккаунтов. Выбери вариант с сервером Node.js или автономные HTML без установки.
